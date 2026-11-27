@@ -16113,5 +16113,32 @@
       "mins": 26,
       "secs": 16
     }
+  },
+  {
+    "date": "2026-11-23",
+    "distance": 5.012,
+    "duration": {
+      "hours": 0,
+      "mins": 27,
+      "secs": 54
+    }
+  },
+  {
+    "date": "2026-11-24",
+    "distance": 5.01,
+    "duration": {
+      "hours": 0,
+      "mins": 30,
+      "secs": 33
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "distance": 5.027661606518334,
+    "duration": {
+      "hours": 0,
+      "mins": 30,
+      "secs": 15
+    }
   }
 ]
